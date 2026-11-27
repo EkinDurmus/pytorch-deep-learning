@@ -181,4 +181,3 @@ if __name__ == "__main__":
     #test
     test_model(model, test_loader, dataset_type= "test") 
     test_model(model, train_loader, dataset_type= "training")
-# %%
